@@ -7,7 +7,7 @@ tags: ["hass", "DuckDNS", "nginx", "Home Assistant" ]
 keywords: [automation, home-assistant]
 ---
 
-we've setup [`Home Assitant`](home-assistant-setup.md) previously. Without static IP, it's hard to access Home Assistant instance out of the home without `hassio cloud`.But it's a subscription service. One of the reason one might choose Home Assistant is to avoid subscription services from a lot of providers.
+we've setup [`Home Assitant`](/posts/home-assistant-setup) previously. Without static IP, it's hard to access Home Assistant instance out of the home without `hassio cloud`.But it's a subscription service. One of the reason one might choose Home Assistant is to avoid subscription services from a lot of providers.
 
 ## DuckDNS Intro
 
